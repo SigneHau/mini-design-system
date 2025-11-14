@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/signe/Documents/Multimediedesigner/3.semester/flow-3/mini-design-system/src/app/page.js"],"sourcesContent":["\nimport Image from \"next/image\";\n\n\n\nexport default function Home() {\n  return (\n    <div className=\"flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black\">\n      <main className=\"flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start\">\n        \n\n        {/* <div className=\"flex items-center gap-4\">\n          <p className=\"max-w-xs text-xl font-semibold\">\n            Her er mine knapper\n          </p>\n          <Button variant=\"danger\">Slet</Button>\n          <Button variant=\"success\">Gem</Button>\n        </div>\n\n        <ButtonDemo\n        text='Gem' variant='success'\n        /> */}\n\n      </main>\n    </div>\n  );\n}\n"],"names":[],"mappings":";;;;;AACA;;;AAIe,SAAS;IACtB,qBACE,8OAAC;QAAI,WAAU;kBACb,cAAA,8OAAC;YAAK,WAAU;;;;;;;;;;;AAkBtB","debugId":null}}]
+}

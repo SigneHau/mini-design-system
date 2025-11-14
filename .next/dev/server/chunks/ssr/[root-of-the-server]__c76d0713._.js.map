@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/signe/Documents/Multimediedesigner/3.semester/flow-3/mini-design-system/src/app/login/page.tsx"],"sourcesContent":["\r\n\r\n\r\nconst Login = () => {\r\n  return (\r\n    <div>\r\n\r\n      <LogInForm />\r\n\r\n     \r\n    </div>\r\n  )\r\n}\r\n\r\nexport default Login\r\n"],"names":[],"mappings":";;;;;;AAGA,MAAM,QAAQ;IACZ,qBACE,8OAAC;kBAEC,cAAA,8OAAC;;;;;;;;;;AAKP;uCAEe","debugId":null}}]
+}

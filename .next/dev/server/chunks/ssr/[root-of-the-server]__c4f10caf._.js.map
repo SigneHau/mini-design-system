@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/signe/Documents/Multimediedesigner/3.semester/flow-3/mini-design-system/src/app/courses/page.tsx"],"sourcesContent":["// app/courses/page.tsx\r\n\r\nimport Link from \"next/link\";\r\n\r\n\r\nconst courses = [\r\n    { slug: \"nextjs-routing\", title: \"Next.js Routing\" },\r\n    { slug: \"react-basics\", title: \"React Basics\" },\r\n    { slug: \"fullstack-supabase\", title: \"Fullstack with Supabase\" },\r\n\r\n];\r\n\r\n\r\nexport default function CoursesPage() {\r\n    return (\r\n\r\n        <>\r\n            <h1>Courses</h1>\r\n            <ul>\r\n                {courses.map((c) => (\r\n                    <li key={c.slug}>\r\n                        <Link href={`/courses/${c.slug}`}>{c.title}</Link>\r\n                    </li>\r\n                ))}\r\n            </ul>\r\n        </>\r\n    );\r\n}"],"names":[],"mappings":"AAAA,uBAAuB;;;;;;AAEvB;;;AAGA,MAAM,UAAU;IACZ;QAAE,MAAM;QAAkB,OAAO;IAAkB;IACnD;QAAE,MAAM;QAAgB,OAAO;IAAe;IAC9C;QAAE,MAAM;QAAsB,OAAO;IAA0B;CAElE;AAGc,SAAS;IACpB,qBAEI;;0BACI,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BACI,QAAQ,GAAG,CAAC,CAAC,kBACV,8OAAC;kCACG,cAAA,8OAAC,0LAAI;4BAAC,MAAM,CAAC,SAAS,EAAE,EAAE,IAAI,EAAE;sCAAG,EAAE,KAAK;;;;;;uBADrC,EAAE,IAAI;;;;;;;;;;;;AAOnC","debugId":null}}]
+}

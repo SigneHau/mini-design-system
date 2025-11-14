@@ -1,0 +1,20 @@
+[00:00:01.925] Server  LOG      ✓ Ready in 1228ms
+[00:00:07.365] Server  LOG      ○ Compiling / ...
+[00:01:48.732] Server  ERROR    ⨯ ReferenceError: instructors is not defined
+[00:01:48.947] Browser ERROR   uncaughtError: ReferenceError: instructors is not defined
+[00:01:55.103] Server  ERROR    ⨯ ReferenceError: instructors is not defined
+[00:01:55.818] Browser ERROR   uncaughtError: ReferenceError: instructors is not defined
+[00:02:08.462] Server  LOG      ✓ Compiled in 64ms
+[00:02:08.717] Server  ERROR    ⨯ ReferenceError: instructors is not defined
+[00:02:09.538] Browser ERROR   uncaughtError: ReferenceError: instructors is not defined
+[00:02:11.007] Server  ERROR    ⨯ ReferenceError: instructors is not defined
+[00:02:11.614] Browser ERROR   uncaughtError: ReferenceError: instructors is not defined
+[00:02:14.755] Server  LOG      ✓ Compiled in 73ms
+[00:02:14.982] Server  ERROR    ⨯ ReferenceError: instructors is not defined
+[00:02:15.552] Browser ERROR   uncaughtError: ReferenceError: instructors is not defined
+[00:02:15.944] Server  LOG      ✓ Compiled in 76ms
+[00:02:16.134] Server  ERROR    ⨯ ReferenceError: instructors is not defined
+[00:02:16.801] Browser ERROR   uncaughtError: ReferenceError: instructors is not defined
+[00:02:29.022] Server  LOG      ✓ Compiled in 45ms
+[00:04:09.326] Server  WARN     ⚠ Cross origin request detected from 192.168.1.221 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins

@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/signe/Documents/Multimediedesigner/3.semester/flow-3/mini-design-system/src/app/teachers/page.tsx"],"sourcesContent":["// app/instructors/page.tsx\r\n\r\nimport Link from \"next/link\";\r\n\r\n\r\nconst teachers= [\r\n    { id: \"1\", title: \"John James\" },\r\n    { id: \"2\", title: \"Hanne Larsen \" },\r\n    { id: \"3\", title: \"Per Sørensen\" },\r\n\r\n];\r\n\r\n\r\nexport default function TeacherPage() {\r\n    return (\r\n\r\n        <>\r\n            <h1>Teachers</h1>\r\n            <ul>\r\n                {teachers.map((c) => (\r\n                    <li key={c.id}>\r\n                        <Link href={`/teachers/${c.id}`}>{c.title}</Link>\r\n                    </li>\r\n                ))}\r\n            </ul>\r\n        </>\r\n    );\r\n}"],"names":[],"mappings":"AAAA,2BAA2B;;;;;;AAE3B;;;AAGA,MAAM,WAAU;IACZ;QAAE,IAAI;QAAK,OAAO;IAAa;IAC/B;QAAE,IAAI;QAAK,OAAO;IAAgB;IAClC;QAAE,IAAI;QAAK,OAAO;IAAe;CAEpC;AAGc,SAAS;IACpB,qBAEI;;0BACI,8OAAC;0BAAG;;;;;;0BACJ,8OAAC;0BACI,SAAS,GAAG,CAAC,CAAC,kBACX,8OAAC;kCACG,cAAA,8OAAC,0LAAI;4BAAC,MAAM,CAAC,UAAU,EAAE,EAAE,EAAE,EAAE;sCAAG,EAAE,KAAK;;;;;;uBADpC,EAAE,EAAE;;;;;;;;;;;;AAOjC","debugId":null}}]
+}

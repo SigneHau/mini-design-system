@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/signe/Documents/Multimediedesigner/3.semester/flow-3/mini-design-system/src/lib/api.js"],"sourcesContent":["'use client';\r\nimport { createClient } from '@supabase/supabase-js';\r\n\r\nconst supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;\r\nconst supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;\r\nconst supabase = createClient(supabaseUrl, supabaseKey);\r\n\r\nexport async function fetchData() {\r\n  const { data } = await supabase.from('my_table').select('*');\r\n  return data;\r\n}\r\n"],"names":[],"mappings":";;;;AACA;AADA;;AAGA,MAAM;AACN,MAAM;AACN,MAAM,WAAW,IAAA,uMAAY,EAAC,aAAa;AAEpC,eAAe;IACpB,MAAM,EAAE,IAAI,EAAE,GAAG,MAAM,SAAS,IAAI,CAAC,YAAY,MAAM,CAAC;IACxD,OAAO;AACT","debugId":null}}]
+}
